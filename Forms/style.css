@@ -26,7 +26,11 @@ form {
 
 /* Interactive */
 
-input[type="text"], input[type="date"] {
+input[type="text"], input[type="date"], textarea {
+
+    min-width: 100%;
+    max-width: 50px; /* Added this here with pixel value to prevent textarea from scaling horizontally */
+    
     margin-top: 10px;
     width: 100%;
     padding-top: 15px;

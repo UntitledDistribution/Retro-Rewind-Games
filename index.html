@@ -32,16 +32,7 @@
 </header>
 
 <body>
-    <script src="script.js" defer></script> <!-- JavaScript Link -->
-
-    <!-- DIALOG BOX(ES) -->
-    <dialog id="dialog-contact">
-        <h2>Contact Us</h2>
-        <p>Email: someone@example.com</p>
-        <p>Address: 12 High Street</p>
-
-        <button id="close-contact">Close</button>
-    </dialog>
+    <script src="carousel.js" defer></script> <!-- JavaScript Link -->
 
 
     <!--
@@ -71,7 +62,7 @@
                 <img id="outer-box-dashed" src="images/games/P3-SuperMarioBros.png" alt="Super Mario Bros product image">
                 <p>Super Mario Bros was a platformer game</p>
 
-                <button>View Product</button> <!-- Add Javascript dialog to button -->
+                <p id="displayPrice">£24.99</p>
             </section>
 
             <section id="shop-card">
@@ -79,7 +70,7 @@
                 <img id="outer-box-dashed" src="images/games/P4-SonicTheHedgehog.png" alt="Sonic the Hedgehog product image">
                 <p>Created by SEGA, the game is a platformer game.</p>
 
-                <button>View Product</button> <!-- Add Javascript dialog to button -->
+                <p id="displayPrice">£14.99</p>
             </section>
 
             <section id="shop-card">
@@ -87,12 +78,12 @@
                 <img id="outer-box-dashed" src="images/games/P5-TheLegendOfZelda.png" alt="The Legend of Zelda product image">
                 <p>Zelda is an adventure game.</p>
                 
-                <button>View Product</button> <!-- Add Javascript dialog to button -->
+                <p id="displayPrice">£49.99</p>
             </section>
         </div>
         <p></p> <!-- Button goes on new line -->
         <div style="margin:22px;">
-            <button id="gold-button">Show More</button>
+            <button onclick="window.location.href='../Shop#games-section'" id="gold-button">Show More</button>
         </div>
     </div>
 
@@ -107,7 +98,8 @@
                 <img id="outer-box-dashed" src="images/consoles/P1-NintendoEntertainmentSystem.png" alt="Nintendo NES product image">
                 <p>Also known as the NES.</p>
 
-                <button>View Product</button> <!-- Add Javascript dialog to button -->
+                <p id="displayPrice">£79.99</p>
+
             </section>
 
             <section id="shop-card">
@@ -115,7 +107,7 @@
                 <img id="outer-box-dashed" src="images/consoles/P2-SonyPlaystation1.png" alt="PS1 product image">
                 <p>Also known as PS1.</p>
 
-                <button>View Product</button> <!-- Add Javascript dialog to button -->
+                <p id="displayPrice">£149.99</p>
             </section>
 
             <section id="shop-card">
@@ -123,12 +115,12 @@
                 <img id="outer-box-dashed" src="images/consoles/P3-Nintendo64.png" alt="N64 product image">
                 <p>Also known as N64.</p>
 
-                <button>View Product</button> <!-- Add Javascript dialog to button -->
+                <p id="displayPrice">£69.99</p>
             </section>
         </div>
         <p></p> <!-- Button goes on new line -->
         <div style="margin:22px;">
-            <button id="gold-button">Show More</button>
+            <button onclick="window.location.href='../Shop#console-section'" id="gold-button">Show More</button>
         </div>
     </div>
 
@@ -143,7 +135,7 @@
                     <img id="outer-box-dashed" src="images/collectibles/P1-Placeholder.png" alt="Collectibles and Merchandise placeholder image">
                     <p>I ran out of ideas.</p>
 
-                    <button>View Product</button> <!-- Add Javascript dialog to button -->
+                    <p id="displayPrice">£10.00</p>
                 </section>
 
                 <section id="shop-card">
@@ -151,7 +143,7 @@
                     <img id="outer-box-dashed" src="images/collectibles/P4-Placeholder.png" alt="Collectibles and Merchandise placeholder image">
                     <p>I ran out of ideas.</p>
 
-                    <button>View Product</button> <!-- Add Javascript dialog to button -->
+                    <p id="displayPrice">£10.00</p>
                 </section>
 
                 <section id="shop-card">
@@ -159,13 +151,13 @@
                     <img id="outer-box-dashed" src="images/collectibles/P6-Placeholder.png" alt="Collectibles and Merchandise placeholder image">
                     <p>I ran out of ideas.</p>
 
-                    <button>View Product</button> <!-- Add Javascript dialog to button -->
+                    <p id="displayPrice">£10.00</p>
                 </section>
             </div>
 
         <p></p> <!-- Button goes on new line -->
         <div style="margin:22px;">
-            <button id="gold-button">Show More</button>
+            <button onclick="window.location.href='../Shop#collectibles-section'" id="gold-button">Show More</button>
         </div>
 
         </div>

@@ -11,8 +11,6 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     
     <link href="https://fonts.googleapis.com/css2?family=Lato&family=Press+Start+2P&display=swap" rel="stylesheet">
-
-    <script src="script.js" defer></script>
 </head>
 
 <!-- GLOBAL HEADER -->
@@ -30,12 +28,18 @@
 </header>
 
 <body>
+
+    <script src="dialog.js" defer></script> <!-- Add Product Details dialog script -->
+
     <!-- Live Search -->
     <div style="text-align: center;">
         <input id="search-box" placeholder="Search...">
     </div>
 
     <!-- Games Catalog -->
+
+    <a id="games-section"></a> <!-- Anchor point, Show more buttons linked to here -->
+
     <div id="outer-box">
         <h1 style="text-align: left; padding-left: 30px">Games Catalog</h1>
 
@@ -46,7 +50,9 @@
                 <img id="outer-box-dashed" src="../images/games/P1-PacMan.png" alt="Pac-Man product image">
                 <p>Pac-Man is a retro arcade game played by thousands.</p>
 
-                <button>View Product</button> <!-- Add Javascript dialog to button -->
+                <p id="displayPrice">£9.99</p>
+
+                <button id="pd-gme1">View Product</button> <!-- Add Javascript dialog to button -->
             </section>
 
             <section id="shop-card">
@@ -54,7 +60,9 @@
                 <img id="outer-box-dashed" src="../images/games/P2-SpaceInvaders.png" alt="Space Invaders product image">
                 <p>Space Invaders was an arcade game.</p>
 
-                <button>View Product</button> <!-- Add Javascript dialog to button -->
+                <p id="displayPrice">£19.99</p>
+
+                <button id="pd-gme2">View Product</button> <!-- Add Javascript dialog to button -->
             </section>
 
             <section id="shop-card">
@@ -62,7 +70,9 @@
                 <img id="outer-box-dashed" src="../images/games/P3-SuperMarioBros.png" alt="Super Mario Bros product image">
                 <p>Super Mario Bros was a platformer game</p>
 
-                <button>View Product</button> <!-- Add Javascript dialog to button -->
+                <p id="displayPrice">£24.99</p>
+
+                <button id="pd-gme3">View Product</button> <!-- Add Javascript dialog to button -->
             </section>
         </div>
 
@@ -73,7 +83,9 @@
                 <img id="outer-box-dashed" src="../images/games/P4-SonicTheHedgehog.png" alt="Sonic the Hedgehog product image">
                 <p>Created by SEGA, the game is a platformer game.</p>
 
-                <button>View Product</button> <!-- Add Javascript dialog to button -->
+                <p id="displayPrice">£14.99</p>
+
+                <button id="pd-gme4">View Product</button> <!-- Add Javascript dialog to button -->
             </section>
 
             <section id="shop-card">
@@ -81,7 +93,9 @@
                 <img id="outer-box-dashed" src="../images/games/P5-TheLegendOfZelda.png" alt="The Legend of Zelda product image">
                 <p>Zelda is an adventure game.</p>
 
-                <button>View Product</button> <!-- Add Javascript dialog to button -->
+                <p id="displayPrice">£49.99</p>
+
+                <button id="pd-gme5">View Product</button> <!-- Add Javascript dialog to button -->
             </section>
 
             <section id="shop-card">
@@ -89,12 +103,17 @@
                 <img id="outer-box-dashed" src="../images/games/P6-FinalFantasy.png" alt="Final Fantasy product image">
                 <p>Final Fantasy is an adventure game</p>
 
-                <button>View Product</button> <!-- Add Javascript dialog to button -->
+                <p id="displayPrice">£12.99</p>
+
+                <button id="pd-gme6">View Product</button> <!-- Add Javascript dialog to button -->
             </section>
         </div>
     </div>
 
     <!-- Console Section -->
+
+    <a id="console-section"></a><!-- Anchor point, Show more buttons linked to here -->
+
     <div id="outer-box">
         <h1 style="text-align: left; padding-left: 30px">Console Catalog</h1>
 
@@ -105,7 +124,9 @@
                 <img id="outer-box-dashed" src="../images/consoles/P1-NintendoEntertainmentSystem.png" alt="Nintendo NES product image">
                 <p>Also known as the NES.</p>
 
-                <button>View Product</button> <!-- Add Javascript dialog to button -->
+                <p id="displayPrice">£79.99</p>
+
+                <button id="pd-cse1">View Product</button> <!-- Add Javascript dialog to button -->
             </section>
 
             <section id="shop-card">
@@ -113,7 +134,9 @@
                 <img id="outer-box-dashed" src="../images/consoles/P2-SonyPlaystation1.png" alt="PS1 product image">
                 <p>Also known as PS1.</p>
 
-                <button>View Product</button> <!-- Add Javascript dialog to button -->
+                <p id="displayPrice">£149.99</p>
+
+                <button id="pd-cse2">View Product</button> <!-- Add Javascript dialog to button -->
             </section>
 
             <section id="shop-card">
@@ -121,7 +144,9 @@
                 <img id="outer-box-dashed" src="../images/consoles/P3-Nintendo64.png" alt="N64 product image">
                 <p>Also known as N64.</p>
 
-                <button>View Product</button> <!-- Add Javascript dialog to button -->
+                <p id="displayPrice">£69.99</p>
+
+                <button id="pd-cse3">View Product</button> <!-- Add Javascript dialog to button -->
             </section>
         </div>
     </div>
@@ -137,6 +162,9 @@
 
 
     <!-- Collectibles & Merchandise -->
+
+    <a id="collectibles-section"></a> <!-- Anchor point, Show more buttons linked to here -->
+
     <div id="outer-box">
         <h1 style="text-align: left; padding-left: 30px">Collectibles & Merchandise</h1>
 
@@ -147,15 +175,19 @@
                 <img id="outer-box-dashed" src="../images/collectibles/P1-Placeholder.png" alt="Collectibles and Merchandise placeholder image">
                 <p>I ran out of ideas.</p>
 
-                <button>View Product</button> <!-- Add Javascript dialog to button -->
+                <p id="displayPrice">£10.00</p>
+
+                <button id="pd-cbl1">View Product</button> <!-- Add Javascript dialog to button -->
             </section>
 
             <section id="shop-card">
                 <h2>C&M 2</h2>
                 <img id="outer-box-dashed" src="../images/collectibles/P2-Placeholder.png" alt="Collectibles and Merchandise placeholder image">
                 <p>I ran out of ideas.</p>
+                
+                <p id="displayPrice">£10.00</p>
 
-                <button>View Product</button> <!-- Add Javascript dialog to button -->
+                <button id="pd-cbl2">View Product</button> <!-- Add Javascript dialog to button -->
             </section>
 
             <section id="shop-card">
@@ -163,7 +195,9 @@
                 <img id="outer-box-dashed" src="../images/collectibles/P3-Placeholder.png" alt="Collectibles and Merchandise placeholder image">
                 <p>I ran out of ideas.</p>
 
-                <button>View Product</button> <!-- Add Javascript dialog to button -->
+                <p id="displayPrice">£10.00</p>
+
+                <button id="pd-cbl3">View Product</button> <!-- Add Javascript dialog to button -->
             </section>
         </div>
 
@@ -174,7 +208,9 @@
                 <img id="outer-box-dashed" src="../images/collectibles/P4-Placeholder.png" alt="Collectibles and Merchandise placeholder image">
                 <p>I ran out of ideas.</p>
 
-                <button>View Product</button> <!-- Add Javascript dialog to button -->
+                <p id="displayPrice">£10.00</p>
+
+                <button id="pd-cbl4">View Product</button> <!-- Add Javascript dialog to button -->
             </section>
 
             <section id="shop-card">
@@ -182,7 +218,9 @@
                 <img id="outer-box-dashed" src="../images/collectibles/P5-Placeholder.png" alt="Collectibles and Merchandise placeholder image">
                 <p>I ran out of ideas.</p>
 
-                <button>View Product</button> <!-- Add Javascript dialog to button -->
+                <p id="displayPrice">£10.00</p>
+
+                <button id="pd-cbl5">View Product</button> <!-- Add Javascript dialog to button -->
             </section>
 
             <section id="shop-card">
@@ -190,10 +228,27 @@
                 <img id="outer-box-dashed" src="../images/collectibles/P6-Placeholder.png" alt="Collectibles and Merchandise placeholder image">
                 <p>I ran out of ideas.</p>
 
-                <button>View Product</button> <!-- Add Javascript dialog to button -->
+                <p id="displayPrice">£10.00</p>
+
+                <button id="pd-cbl6">View Product</button> <!-- Add Javascript dialog to button -->
             </section>
         </div>
     </div>
+
+
+    <!-- Product Details Dialog -->
+    <dialog id="pd-dialog">
+        <div style="padding-bottom: 15px; border-bottom: dashed; border-color: #FF2A2A; border-width: 4px;">
+            <h2 id="productTitle">Title</h2>
+            <img id="productImage" alt="Loading...">
+        </div>
+        <div>
+            <p id="productDescription">Description</p>
+            <p id="productPrice">£0.00</p>
+            <button id="purchase">Buy</button>
+            <button id="close">Go Back</button>
+        </div>
+    </dialog>
 
 
     <!-- Footer -->

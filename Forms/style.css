@@ -1,4 +1,23 @@
-/* MAIN */
+/*
+##################
+# GENERAL STYLES #
+##################
+*/
+
+/* Area */
+
+body {
+    text-align: left;
+    margin: 10px;
+
+    font-family: "Lato", system-ui;
+    color: white;
+    background-color: #0D0D0D;
+}
+
+table {
+    width: 100%;
+}
 
 th {
     padding-top: 20px;
@@ -9,38 +28,36 @@ td {
     text-align: left;
 }
 
-body {
-    text-align: left;
-    margin: 10px;
-    font-family: "Lato";
-    color: white;
-    background-color: #0D0D0D;
-}
-table {
-    width: 100%;
-}
-
 form {
     width: 100%;
 }
 
-/* Interactive */
+/*
+####################
+# INTERACTIVE / UI #
+####################
+*/
+
+/* Input fields */
 
 input[type="text"], input[type="date"], textarea {
-
     min-width: 100%;
-    max-width: 50px; /* Added this here with pixel value to prevent textarea from scaling horizontally */
+    max-width: 50px; /* Added this here with pixel value to prevent textarea from scaling horizontally - Wouldn't work with percentage value. This seems to work regardless of the conflict. */
     
     margin-top: 10px;
     width: 100%;
+
     padding-top: 15px;
     padding-bottom: 15px;
     padding-left: 20px;
+
     box-sizing: border-box;
     background-color: #0D0D0D;
+
     text-align: left;
     color: white;
     font-size: 14px;
+
     border: solid;
     border-color: #343434;
     border-width: 3px;
@@ -49,7 +66,7 @@ input[type="text"], input[type="date"], textarea {
 input[type="checkbox"] {
     height: 15px;
     width: 15px;
-    margin-top: 0;
+    margin-top: 0px;
 }
 
 select {
@@ -72,23 +89,27 @@ select {
     border-width: 3px;
 }
 
+/* Buttons */
+
 button {
     background-color: #0D0D0D;
     font-family: "Press Start 2P", system-ui;
     color: white;
+
     border: solid;
     border-color: #FF2A2A;
     border-width: 3px;
-    padding-top: 5px;
+
     padding-top: 8px;
     padding-bottom: 8px;
     padding-left: 25px;
     padding-right: 25px;
-    margin-top: 15px;
-    text-align: center;
 
+    margin-top: 15px;
     margin-left: 5px;
     margin-right: 5px;
+
+    text-align: center;
 }
 
 button:hover {

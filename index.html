@@ -3,14 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shop</title>
-    <link rel="stylesheet" href="../style.css"> <!-- Stylesheet is in parent directory -->
-
+    <title>Retro Rewind Games</title>
+    <link rel="stylesheet" href="style.css">
+    
     <!-- GOOGLE FONTS IMPORT -->    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     
     <link href="https://fonts.googleapis.com/css2?family=Lato&family=Press+Start+2P&display=swap" rel="stylesheet">
+    
+
+    <script src="script.js" defer></script>
+    
 </head>
 
 <!-- GLOBAL HEADER -->
@@ -19,247 +23,147 @@
     <h1 class="header-h1">[Retro Rewind Games]</h1>
     
     <nav>
-        <button onclick="window.location.href='../'">Home</button>
-        <button class="selected-header-button" onclick="window.location.href='../Shop'">Shop</button>
-        <button onclick="window.location.href='../Events'">Community Events</button>
-        <button onclick="window.location.href='../Placements'">Work Placements</button>
-        <button onclick="window.location.href='../Contact'">Contact</button>
+        <button class="selected-header-button" onclick="window.location.href='./'">Home</button>
+        <button onclick="window.location.href='./Shop'">Shop</button>
+        <button onclick="window.location.href='./Events'">Community Events</button>
+        <button onclick="window.location.href='./Placements'">Work Placements</button>
+        <button onclick="window.location.href='./Contact'">Contact</button>
     </nav>
 </header>
 
 <body>
+    <script src="carousel.js" defer></script> <!-- Carousel Javascript Link -->
 
-    <script src="dialog.js" defer></script> <!-- Add Product Details dialog script -->
 
-    <script src="liveSearch.js" defer></script> <!-- Live Search mechanism script -->
+    <!--
+    ###########################
+    ##       Promotions      ##
+    ###########################
+    -->
+    
+    <div id="outer-box">
+        <div id="inner-box">
+            <img id="carousel-image"></img>
+        </div>
 
-    <!-- Live Search -->
-    <div style="text-align: center;">
-        <input id="search-box" placeholder="Search...">
-        <p id="resultCount">Loading...</p>
+        <button style="align-self: center;" id="previous">Previous</button>
+        <button style="align-self: center;" id="next">Next</button>
     </div>
 
-    <!-- Games Catalog -->
 
-    <a id="games-section"></a> <!-- Anchor point, Show more buttons linked to here -->
-
+    <!-- Featured Games -->
     <div id="outer-box">
-        <h1 style="text-align: left; padding-left: 30px">Games Catalog</h1>
+        <h1 style="text-align: left; padding-left: 30px">Featured Games</h1>
 
-        <div id="shop-widget">
-
-            <section id="shop-card">
-                <h2>Pac-Man</h2>
-                <img id="outer-box-dashed" src="../images/games/P1-PacMan.png" alt="Pac-Man product image">
-                <p>Pac-Man is a retro arcade game played by thousands.</p>
-
-                <p id="displayPrice">£9.99</p>
-
-                <button id="pd-gme1">View Product</button> <!-- Add Javascript dialog to button -->
-            </section>
-
-            <section id="shop-card">
-                <h2>Space Invaders</h2>
-                <img id="outer-box-dashed" src="../images/games/P2-SpaceInvaders.png" alt="Space Invaders product image">
-                <p>Space Invaders was an arcade game.</p>
-
-                <p id="displayPrice">£19.99</p>
-
-                <button id="pd-gme2">View Product</button> <!-- Add Javascript dialog to button -->
-            </section>
+        <div style="margin-left: 15px; margin-right: 15px"; id="shop-widget">
 
             <section id="shop-card">
                 <h2>Super Mario Bros</h2>
-                <img id="outer-box-dashed" src="../images/games/P3-SuperMarioBros.png" alt="Super Mario Bros product image">
+                <img id="outer-box-dashed" src="images/games/P3-SuperMarioBros.png" alt="Super Mario Bros product image">
                 <p>Super Mario Bros was a platformer game</p>
 
                 <p id="displayPrice">£24.99</p>
-
-                <button id="pd-gme3">View Product</button> <!-- Add Javascript dialog to button -->
             </section>
-        </div>
-
-        <div id="shop-widget">
 
             <section id="shop-card">
                 <h2>Sonic the Hedgehog</h2>
-                <img id="outer-box-dashed" src="../images/games/P4-SonicTheHedgehog.png" alt="Sonic the Hedgehog product image">
+                <img id="outer-box-dashed" src="images/games/P4-SonicTheHedgehog.png" alt="Sonic the Hedgehog product image">
                 <p>Created by SEGA, the game is a platformer game.</p>
 
                 <p id="displayPrice">£14.99</p>
-
-                <button id="pd-gme4">View Product</button> <!-- Add Javascript dialog to button -->
             </section>
 
             <section id="shop-card">
                 <h2>The Legend of Zelda</h2>
-                <img id="outer-box-dashed" src="../images/games/P5-TheLegendOfZelda.png" alt="The Legend of Zelda product image">
+                <img id="outer-box-dashed" src="images/games/P5-TheLegendOfZelda.png" alt="The Legend of Zelda product image">
                 <p>Zelda is an adventure game.</p>
-
+                
                 <p id="displayPrice">£49.99</p>
-
-                <button id="pd-gme5">View Product</button> <!-- Add Javascript dialog to button -->
             </section>
-
-            <section id="shop-card">
-                <h2>Final Fantasy</h2>
-                <img id="outer-box-dashed" src="../images/games/P6-FinalFantasy.png" alt="Final Fantasy product image">
-                <p>Final Fantasy is an adventure game</p>
-
-                <p id="displayPrice">£12.99</p>
-
-                <button id="pd-gme6">View Product</button> <!-- Add Javascript dialog to button -->
-            </section>
+        </div>
+        <p></p> <!-- Button goes on new line -->
+        <div style="margin:22px;">
+            <button onclick="window.location.href='./Shop#games-section'" id="gold-button">Show More</button>
         </div>
     </div>
 
-    <!-- Console Section -->
-
-    <a id="console-section"></a><!-- Anchor point, Show more buttons linked to here -->
-
+    <!-- Featured Consoles -->
     <div id="outer-box">
-        <h1 style="text-align: left; padding-left: 30px">Console Catalog</h1>
+        <h1 style="text-align: left; padding-left: 30px">Featured Consoles</h1>
 
-        <div id="shop-widget">
+        <div style="margin-left: 15px; margin-right: 15px"; id="shop-widget">
 
             <section id="shop-card">
                 <h2>Nintendo Entertainment System</h2>
-                <img id="outer-box-dashed" src="../images/consoles/P1-NintendoEntertainmentSystem.png" alt="Nintendo NES product image">
+                <img id="outer-box-dashed" src="images/consoles/P1-NintendoEntertainmentSystem.png" alt="Nintendo NES product image">
                 <p>Also known as the NES.</p>
 
                 <p id="displayPrice">£79.99</p>
 
-                <button id="pd-cse1">View Product</button> <!-- Add Javascript dialog to button -->
             </section>
 
             <section id="shop-card">
                 <h2>Sony Playstation 1</h2>
-                <img id="outer-box-dashed" src="../images/consoles/P2-SonyPlaystation1.png" alt="PS1 product image">
+                <img id="outer-box-dashed" src="images/consoles/P2-SonyPlaystation1.png" alt="PS1 product image">
                 <p>Also known as PS1.</p>
 
                 <p id="displayPrice">£149.99</p>
-
-                <button id="pd-cse2">View Product</button> <!-- Add Javascript dialog to button -->
             </section>
 
             <section id="shop-card">
                 <h2>Nintendo 64</h2>
-                <img id="outer-box-dashed" src="../images/consoles/P3-Nintendo64.png" alt="N64 product image">
+                <img id="outer-box-dashed" src="images/consoles/P3-Nintendo64.png" alt="N64 product image">
                 <p>Also known as N64.</p>
 
                 <p id="displayPrice">£69.99</p>
-
-                <button id="pd-cse3">View Product</button> <!-- Add Javascript dialog to button -->
             </section>
         </div>
-    </div>
-
-    <!-- Console Trade Form -->
-    <div id="tradeForm"> <!-- Hides when search is in use -->
-
-        <div id="outer-box">
-            <h1 style="text-align: left; padding-left: 30px">Want to trade your console?</h1>
-
-            <div id="inner-box">
-                <iframe style="height: 425px"; src="../Forms/TradeConsole/index.html" title="Console trade-in form"></iframe>
-            </div>
+        <p></p> <!-- Button goes on new line -->
+        <div style="margin:22px;">
+            <button onclick="window.location.href='./Shop#console-section'" id="gold-button">Show More</button>
         </div>
-        
     </div>
 
-
-    <!-- Collectibles & Merchandise -->
-
-    <a id="collectibles-section"></a> <!-- Anchor point, Show more buttons linked to here -->
-
+    <!-- Featured Collectibles & Merchandise -->
     <div id="outer-box">
-        <h1 style="text-align: left; padding-left: 30px">Collectibles & Merchandise</h1>
+        <h1 style="text-align: left; padding-left: 30px">Featured Collectibles & Merchandise</h1>
 
-        <div id="shop-widget">
+            <div style="margin-left: 15px; margin-right: 15px"; id="shop-widget">
 
-            <section id="shop-card">
-                <h2>C&M 1</h2>
-                <img id="outer-box-dashed" src="../images/collectibles/P1-Placeholder.png" alt="Collectibles and Merchandise placeholder image">
-                <p>I ran out of ideas.</p>
+                <section id="shop-card">
+                    <h2>C&M 1</h2>
+                    <img id="outer-box-dashed" src="images/collectibles/P1-Placeholder.png" alt="Collectibles and Merchandise placeholder image">
+                    <p>I ran out of ideas.</p>
 
-                <p id="displayPrice">£10.00</p>
+                    <p id="displayPrice">£10.00</p>
+                </section>
 
-                <button id="pd-cbl1">View Product</button> <!-- Add Javascript dialog to button -->
-            </section>
+                <section id="shop-card">
+                    <h2>C&M 4</h2>
+                    <img id="outer-box-dashed" src="images/collectibles/P4-Placeholder.png" alt="Collectibles and Merchandise placeholder image">
+                    <p>I ran out of ideas.</p>
 
-            <section id="shop-card">
-                <h2>C&M 2</h2>
-                <img id="outer-box-dashed" src="../images/collectibles/P2-Placeholder.png" alt="Collectibles and Merchandise placeholder image">
-                <p>I ran out of ideas.</p>
-                
-                <p id="displayPrice">£10.00</p>
+                    <p id="displayPrice">£10.00</p>
+                </section>
 
-                <button id="pd-cbl2">View Product</button> <!-- Add Javascript dialog to button -->
-            </section>
+                <section id="shop-card">
+                    <h2>C&M 6</h2>
+                    <img id="outer-box-dashed" src="images/collectibles/P6-Placeholder.png" alt="Collectibles and Merchandise placeholder image">
+                    <p>I ran out of ideas.</p>
 
-            <section id="shop-card">
-                <h2>C&M 3</h2>
-                <img id="outer-box-dashed" src="../images/collectibles/P3-Placeholder.png" alt="Collectibles and Merchandise placeholder image">
-                <p>I ran out of ideas.</p>
+                    <p id="displayPrice">£10.00</p>
+                </section>
+            </div>
 
-                <p id="displayPrice">£10.00</p>
-
-                <button id="pd-cbl3">View Product</button> <!-- Add Javascript dialog to button -->
-            </section>
+        <p></p> <!-- Button goes on new line -->
+        <div style="margin:22px;">
+            <button onclick="window.location.href='./Shop#collectibles-section'" id="gold-button">Show More</button>
         </div>
 
-        <div id="shop-widget">
-
-            <section id="shop-card">
-                <h2>C&M 4</h2>
-                <img id="outer-box-dashed" src="../images/collectibles/P4-Placeholder.png" alt="Collectibles and Merchandise placeholder image">
-                <p>I ran out of ideas.</p>
-
-                <p id="displayPrice">£10.00</p>
-
-                <button id="pd-cbl4">View Product</button> <!-- Add Javascript dialog to button -->
-            </section>
-
-            <section id="shop-card">
-                <h2>C&M 5</h2>
-                <img id="outer-box-dashed" src="../images/collectibles/P5-Placeholder.png" alt="Collectibles and Merchandise placeholder image">
-                <p>I ran out of ideas.</p>
-
-                <p id="displayPrice">£10.00</p>
-
-                <button id="pd-cbl5">View Product</button> <!-- Add Javascript dialog to button -->
-            </section>
-
-            <section id="shop-card">
-                <h2>C&M 6</h2>
-                <img id="outer-box-dashed" src="../images/collectibles/P6-Placeholder.png" alt="Collectibles and Merchandise placeholder image">
-                <p>I ran out of ideas.</p>
-
-                <p id="displayPrice">£10.00</p>
-
-                <button id="pd-cbl6">View Product</button> <!-- Add Javascript dialog to button -->
-            </section>
         </div>
     </div>
 
-
-    <!-- Product Details Dialog -->
-    <dialog id="pd-dialog">
-        <div style="padding-bottom: 15px; border-bottom: dashed; border-color: #FF2A2A; border-width: 4px;">
-            <h2 id="productTitle">Title</h2>
-            <img id="productImage" alt="Loading...">
-        </div>
-        <div>
-            <p id="productDescription">Description</p>
-            <p id="productPrice">£0.00</p>
-            <button id="purchase">Buy</button>
-            <button id="close">Go Back</button>
-        </div>
-    </dialog>
-
-
-    <!-- Footer -->
     <footer>Retro Rewind Games</footer>
-    
+
 </body>
 </html>

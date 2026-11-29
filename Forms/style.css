@@ -32,6 +32,23 @@ form {
     width: 100%;
 }
 
+dialog {
+    background-color: #0D0D0D;
+    color: white;
+
+    border: solid;
+    border-color: #FF2A2A;
+    border-width: 4px;
+
+    text-align: center;
+    padding: 15px;
+    width: 95%;
+}
+
+dialog::backdrop {
+    background-color: #0D0D0D;
+}
+
 /*
 ####################
 # INTERACTIVE / UI #
@@ -116,3 +133,4 @@ button:hover {
     background-color: #FF2A2A;
     color: black;
 }
+

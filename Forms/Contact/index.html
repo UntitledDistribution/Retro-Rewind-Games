@@ -13,7 +13,11 @@
 </head>
 
 <body>
-    <form>
+
+    <!-- Link Submission JavaScript -->
+    <script src="../submit.js" defer></script>
+
+    <form id="theForm">
         <table>
 
             <!-- Question 1: Email Address | TEXT -->
@@ -23,7 +27,7 @@
             </tr>
             <tr>
                 <td> <!-- TD = Table Data -->
-                    <input type="text" class="form"; name="reply-email" placeholder="Format: someone@example.com">
+                    <input type="text" class="form"; name="reply-email" placeholder="Format: someone@example.com" required>
                 </td>
             </tr>
 
@@ -34,7 +38,7 @@
             </tr>
             <tr>
                 <td> <!-- TD = Table Data -->
-                    <textarea style="min-height: 175px;" type="text" class="form"; name="query" placeholder="Type here..."></textarea>
+                    <textarea style="min-height: 175px;" type="text" class="form"; name="query" placeholder="Type here..." required></textarea>
                 </td>
             </tr>
 
@@ -42,5 +46,19 @@
 
         <button type="submit">Submit</button>
     </form>
+
+    <!-- Submission Dialog -->
+    <dialog id="submitted-dialog">
+        
+        <div style="padding-bottom: 5px; border-bottom: dashed; border-color: #FF2A2A; border-width: 4px;">
+            <h2 id="productTitle">Your response was submitted.</h2>
+        </div>
+
+        <div>
+            <p id="recordedInfo">Loading...</p>
+            <button onclick="location.reload();">Start Over</button>
+        </div>
+
+    </dialog>
 </body>
 </html>

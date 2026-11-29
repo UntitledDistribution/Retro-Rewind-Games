@@ -13,7 +13,11 @@
 </head>
 
 <body>
-    <form>
+
+    <!-- Link Submission JavaScript -->
+    <script src="../submit.js" defer></script>
+
+    <form id="theForm">
         <table>
 
 
@@ -24,7 +28,7 @@
             </tr>
             <tr>
                 <td> <!-- TD = Table Data -->
-                    <input type="text" class="form"; name="firstName" placeholder="Type here...">
+                    <input type="text" class="form"; name="firstName" placeholder="Type here..." required>
                 </td>
             </tr>
 
@@ -35,7 +39,7 @@
             </tr>
             <tr>
                 <td> <!-- TD = Table Data -->
-                    <input type="text" class="form"; name="lastName" placeholder="Type here...">
+                    <input type="text" class="form"; name="lastName" placeholder="Type here..." required>
                 </td>
             </tr>
 
@@ -46,7 +50,7 @@
             </tr>
             <tr>
                 <td> <!-- TD = Table Data -->
-                    <input type="text" class="form"; name="email" placeholder="Type here...">
+                    <input type="text" class="form"; name="email" placeholder="Type here..." required>
                 </td>
             </tr>
 
@@ -57,7 +61,7 @@
             </tr>
             <tr>
                 <td> <!-- TD = Table Data -->
-                    <input type="text" class="form"; name="contactNumber" placeholder="Type here...">
+                    <input type="text" class="form"; name="contactNumber" placeholder="Type here..." required>
                 </td>
             </tr>
 
@@ -68,7 +72,7 @@
             </tr>
             <tr>
                 <td> <!-- TD = Table Data -->
-                    <input type="text" class="form"; name="collegeCourse" placeholder="Type here...">
+                    <input type="text" class="form"; name="collegeCourse" placeholder="Type here..." required>
                 </td>
             </tr>
 
@@ -79,7 +83,7 @@
             </tr>
             <tr>
                 <td> <!-- TD = Table Data -->
-                    <input type="text" class="form"; name="studyYear" placeholder="Type here...">
+                    <input type="text" class="form"; name="studyYear" placeholder="Type here..." required>
                 </td>
             </tr>
 
@@ -91,9 +95,9 @@
             <tr>
                 <td> <!-- TD = Table Data -->
                     <p>Start Date:</p>
-                    <input style="margin-top: 0px !important" type="date" class="form"; name="startDate">
+                    <input style="margin-top: 0px !important" type="date" class="form"; name="startDate" required>
                     <p>Finish Date:</p>
-                    <input style="margin-top: 0px !important" type="date" class="form"; name="finishDate">
+                    <input style="margin-top: 0px !important" type="date" class="form"; name="finishDate" required>
                 </td>
             </tr>
 
@@ -104,8 +108,8 @@
             </tr>
             <tr>
                 <td> <!-- TD = Table Data -->
-                    <select name="interests">
-                        <option value="">-- Select an Option --</option>
+                    <select name="interests" required>
+                        <option value="">-- Select an Option --</option> <!-- First value set as 'Select option' with value = "" so 'required' can be enforced -->
 
                         <option value="retail">Retail Operations</option>
                         <option value="service">Customer Service</option>
@@ -165,5 +169,19 @@
 
         <button type="submit">Submit</button>
     </form>
+
+    <!-- Submission Dialog -->
+    <dialog id="submitted-dialog">
+        
+        <div style="padding-bottom: 5px; border-bottom: dashed; border-color: #FF2A2A; border-width: 4px;">
+            <h2 id="productTitle">Your response was submitted.</h2>
+        </div>
+
+        <div>
+            <p id="recordedInfo">Loading...</p>
+            <button onclick="location.reload();">Start Over</button>
+        </div>
+
+    </dialog>
 </body>
 </html>

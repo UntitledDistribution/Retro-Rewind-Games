@@ -31,9 +31,12 @@
 
     <script src="dialog.js" defer></script> <!-- Add Product Details dialog script -->
 
+    <script src="liveSearch.js" defer></script> <!-- Live Search mechanism script -->
+
     <!-- Live Search -->
     <div style="text-align: center;">
         <input id="search-box" placeholder="Search...">
+        <p id="resultCount">Loading...</p>
     </div>
 
     <!-- Games Catalog -->
@@ -152,12 +155,16 @@
     </div>
 
     <!-- Console Trade Form -->
-    <div id="outer-box">
-        <h1 style="text-align: left; padding-left: 30px">Want to trade your console?</h1>
+    <div id="tradeForm"> <!-- Hides when search is in use -->
 
-        <div id="inner-box">
-            <iframe style="height: 425px"; src="../Forms/TradeConsole/index.html" title="Console trade-in form"></iframe>
+        <div id="outer-box">
+            <h1 style="text-align: left; padding-left: 30px">Want to trade your console?</h1>
+
+            <div id="inner-box">
+                <iframe style="height: 425px"; src="../Forms/TradeConsole/index.html" title="Console trade-in form"></iframe>
+            </div>
         </div>
+        
     </div>
 
 

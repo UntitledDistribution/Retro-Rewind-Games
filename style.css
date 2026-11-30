@@ -259,6 +259,11 @@ dialog {
     width: 30%;
 }
 
+dialog::backdrop {
+    background-color: #0D0D0D;
+    opacity: 0.8;
+}
+
 #th-details {
     font-family: "Press Start 2P";
     font-size: 16px;

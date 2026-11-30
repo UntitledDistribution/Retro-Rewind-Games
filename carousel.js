@@ -2,15 +2,15 @@
 const photos = [
     {
         src: 'images/banners/B1.png',
-        alt: 'Placeholder 1'
+        alt: 'New Stock Promotional Banner'
     },
     {
         src: 'images/banners/B2.png',
-        alt: 'Placeholder 2'
+        alt: 'Upcoming Events Promotional Banner'
     },
         {
         src: 'images/banners/B3.png',
-        alt: 'Placeholder 3'
+        alt: 'Placements Promotional Banner'
     },
 ]
 

@@ -165,10 +165,13 @@ iframe {
 
 #shop-widget {
     margin-top: 20px;
-    margin-left: 15px; 
-    margin-right: 15px;
+    margin-left: 2%;
+    margin-right: 2%;
 
     display: flex;
+    flex-wrap: wrap;
+    gap: 15px; /* Adds minimum space between each shop card before it appears on the same row */
+
     justify-content: center;
 }
 
@@ -178,20 +181,61 @@ iframe {
     border-width: 3px;
 
     padding-top: 5px;
-    padding-bottom: 10px;
-    padding-left: 50px;
-    padding-right: 50px;
+    padding-bottom: 15px;
+    padding-left: 15px;
+    padding-right: 15px;
 
-    margin-left: 10px;
-    margin-right: 10px;
-    width: 100%;
+    margin-left: 5px;
+    margin-right: 5px;
+
+    width: 450px;
+    box-sizing: border-box;
 }
+
+#shop-card img { /* All images using or under that divider tag */
+
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: auto;
+    margin-right: auto;
+
+    width: 350px;
+
+    max-width: 550px; /* How large it can grow up to */
+    height: auto;
+
+}
+
+/* SCREEN CONTRAINT FIXES */
+
+@media (max-width: 600px) {
+    #shop-card {
+        width: 100%;
+    }
+
+    #shop-card img {
+        width: 85%; /* Width of image for mobile screens scales to 85% */
+        max-width: 450px; /* Prevents image from being too large which can fix some overlapping */
+    }
+}
+
 
 #gold-button {
     color: #FFB900;
     border-color: #FFB900;
     margin-left: 0px;
     width: 100%;
+}
+
+#gold-button:hover {
+    color: black;
+    background-color: #FFB900;
+}
+
+#productPrice, #displayPrice {
+    font-family: "Press Start 2P", system-ui;
+    font-size: 14px;
+    color: #FFB900;
 }
 
 #gold-button:hover {

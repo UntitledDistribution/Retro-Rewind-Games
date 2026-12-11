@@ -223,13 +223,25 @@ iframe {
 #gold-button {
     color: #FFB900;
     border-color: #FFB900;
+
     margin-left: 0px;
+    margin-right: 0px;
+    
     width: 100%;
+    max-width: 1400px; /* Size of all three cards horizontally on page */
+    box-sizing: border-box;
 }
 
 #gold-button:hover {
     color: black;
     background-color: #FFB900;
+}
+
+#gold-button-wrap {
+    flex-basis: 100%;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
 }
 
 #productPrice, #displayPrice {
